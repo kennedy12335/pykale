@@ -24,6 +24,6 @@ tensorly
 # torch>=1.7.0
 torch-geometric
 
-torchsummary>=1.5.0
+torchsummary>=1.5.1
 torchvision
 yacs>=0.1.7
