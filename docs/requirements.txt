@@ -13,7 +13,7 @@ nbsphinx-link
 numpy
 
 pandas
-pillow>=6.2.0
+pillow>=11.3.0
 PyTDC
 pytorch-lightning
 rdkit-pypi
