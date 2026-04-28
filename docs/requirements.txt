@@ -26,4 +26,4 @@ torch-geometric
 
 torchsummary>=1.5.0
 torchvision
-yacs>=0.1.7
+yacs>=0.1.8
